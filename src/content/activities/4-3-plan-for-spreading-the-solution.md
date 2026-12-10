@@ -30,4 +30,4 @@ prompts:
 
 - **[Scaling-up strategy (WHO/ExpandNet)](https://www.who.int/publications/i/item/9789241500319):** Nine steps for expanding health service innovations that have been tested in pilots.
 - **[Benefits management](https://projectdelivery.gov.uk/teal-book/home/part-e-planning-and-control/chapter-19-benefits-management/):** Defines expected benefits and measures, and follows them when the solution is expanded.
-- **[Cost-benefit analysis](https://www.atlassian.com/work-management/strategic-planning/cost-benefit-analysis):** Compares the costs of expanding with the expected benefits.
+- **[Cost-benefit analysis](https://online.hbs.edu/blog/post/cost-benefit-analysis):** Compares the costs of expanding with the expected benefits.

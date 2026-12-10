@@ -23,8 +23,8 @@ prompts:
 - Hold workshops to agree what success means for patients and families, clinical staff, administrative staff, IT and leaders.
 - Define results in four areas: clinical (for example patient safety), operational (for example time saved), user experience (for example how much the solution is used) and organisational (for example cost or staff satisfaction).
 - Measure the current level (the starting point) before implementation starts.
-- Turn the results into [SMART goals](https://www.mindtools.com/a4wo118/smart-goals) with target values, dates and milestones.
-- Show all areas together, for example in a [balanced scorecard](https://balancedscorecard.org/bsc-basics-overview/), so that no single measure dominates.
+- Turn the results into [SMART goals](https://qilothian.scot.nhs.uk/aim-statements-1) with target values, dates and milestones.
+- Show all areas together, for example in one overview, so that no single measure dominates.
 - Write a measurement plan: what is measured, how, by whom and how often.
 - Report regularly against the targets, and review them as you learn.
 
@@ -32,6 +32,5 @@ prompts:
 
 - **[Logic model](https://thecompassforsbc.org/how-to-guide/how-develop-logic-model-0):** A visual map that links resources and activities to results in the short and long term.
 - **[Theory of change](https://www.theoryofchange.org/what-is-theory-of-change/):** Explains how and why the planned activities are expected to lead to the wanted change.
-- **[SMART goals](https://www.mindtools.com/a4wo118/smart-goals):** Goals that are Specific, Measurable, Achievable, Relevant and Time-bound.
-- **[Balanced scorecard](https://balancedscorecard.org/bsc-basics-overview/):** A dashboard that shows results from several perspectives, such as clinical, operational, financial and user experience.
+- **[SMART goals](https://qilothian.scot.nhs.uk/aim-statements-1):** Goals that are Specific, Measurable, Achievable, Relevant and Time-bound.
 - **[Key performance indicators (KPIs)](https://www.kpi.org/kpi-basics/):** Specific measures linked to the goals.

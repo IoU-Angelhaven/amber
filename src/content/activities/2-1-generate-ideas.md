@@ -34,4 +34,4 @@ prompts:
 - **[“How might we…?” questions](https://www.designkit.org/methods/how-might-we.html):** Open questions that start a creative discussion.
 - **[Scenarios and role play](https://servicedesigntools.org/tools/role-playing):** Act out a situation to understand how an idea would work in practice.
 - **[Co-creation](https://ijic.org/articles/10.5334/ijic.5573):** Staff, patients and others develop ideas together.
-- **[Impact-effort matrix](https://www.learnleansigma.com/guides/impact-effort-matrix/):** A simple grid that sorts ideas by how much they help and how much work they need.
+- **[Impact-effort matrix](https://qilothian.scot.nhs.uk/prioritisation-matrix-1):** A simple grid that sorts ideas by how much they help and how much work they need.

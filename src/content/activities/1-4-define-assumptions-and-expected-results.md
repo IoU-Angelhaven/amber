@@ -27,6 +27,6 @@ prompts:
 
 ## Methods and tools
 
-- **[Assumption mapping](https://www.strategyzer.com/library/how-assumptions-mapping-can-focus-your-teams-on-running-experiments-that-matter):** A grid that sorts assumptions by how important they are and how much evidence you have.
+- **[Assumption mapping](https://cp.catapult.org.uk/playbook-tool/assumption-mapping/):** A grid that sorts assumptions by how important they are and how much evidence you have.
 - **[Liberating Structures](https://liberatingstructures.com/):** A collection of ready-made group exercises that give everyone a voice.
 - **[“How might we…?” questions](https://www.designkit.org/methods/how-might-we.html):** A way to turn a problem into an open question that invites ideas.

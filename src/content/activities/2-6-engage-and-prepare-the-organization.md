@@ -31,11 +31,10 @@ prompts:
 
 ## Methods and tools
 
-- **[Stakeholder analysis](https://asana.com/resources/project-stakeholder):** Sorts stakeholders by influence and interest.
-- **[Communication plan](https://www.smartsheet.com/content/project-communications-plan):** Messages, audiences, channels, timing and responsibilities.
-- **[Business case](https://www.atlassian.com/work-management/project-management/business-case):** A document that explains costs, benefits and risks, and why the investment is worthwhile.
-- **[Roadmap](https://www.projectmanager.com/blog/strategic-roadmap):** A long-term plan with phases and milestones.
-- **[Change readiness assessment](https://www.prosci.com/blog/when-should-you-use-a-change-management-readiness-assessment):** Checks how prepared the organisation is for change.
-- **[Training needs analysis](https://www.aihr.com/blog/training-needs-analysis/):** Finds out which skills staff need to learn.
+- **[Stakeholder analysis](https://www.essex.ac.uk/staff/strategic-project-delivery/stakeholder-analysis-comms-plan):** Sorts stakeholders by influence and interest.
+- **[Communication plan](https://deliveringresults.leeds.ac.uk/delivering-results-themes/people/communication/):** Messages, audiences, channels, timing and responsibilities.
+- **[Business case](https://www.essex.ac.uk/staff/strategic-project-delivery/business-case-guide):** A document that explains costs, benefits and risks, and why the investment is worthwhile.
+- **[Roadmap](https://www.gov.uk/service-manual/agile-delivery/developing-a-roadmap):** A long-term plan with phases and milestones.
+- **[Training needs analysis](https://performanceandimprovement.nhs.wales/functions/quality-safety-and-improvement/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/training-needs-analysis-toolkit-guide/):** Finds out which skills staff need to learn.
 - **[Patient advisory group](https://www.ahrq.gov/evidencenow/tools/advisory-council.html):** A group of patients and relatives who advise the organisation.
 - **[Champions](https://link.springer.com/article/10.1186/s13012-020-01024-9):** Respected colleagues who support the change in their teams.

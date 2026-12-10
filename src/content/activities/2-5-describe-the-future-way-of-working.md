@@ -31,7 +31,7 @@ prompts:
 
 ## Methods and tools
 
-- **[Process map](https://qi.elft.nhs.uk/resource/flow-charts) and [swimlane diagram](https://lucid.co/diagram/swimlane/tutorial):** Show the steps and who does what.
+- **[Process map](https://qi.elft.nhs.uk/resource/flow-charts) and [swimlane diagram](https://performanceandimprovement.nhs.wales/functions/quality-safety-and-improvement/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/swimlane-diagrams-toolkit-guide/):** Show the steps and who does what.
 - **[Service blueprint](https://www.nngroup.com/articles/service-blueprints-definition/):** Shows what the patient sees and what happens behind the scenes.
 - **[Patient journey map](https://www.nngroup.com/articles/journey-mapping-101/):** Shows the wanted patient experience from start to end.
-- **[Data flow diagram](https://lucid.co/diagram/dfd/tutorial):** Shows how information moves between people and systems.
+- **[Data flow diagram](https://en.wikipedia.org/wiki/Data-flow_diagram):** Shows how information moves between people and systems.

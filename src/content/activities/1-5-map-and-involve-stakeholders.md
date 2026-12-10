@@ -28,7 +28,7 @@ prompts:
 
 ## Methods and tools
 
-- **[Stakeholder analysis](https://asana.com/resources/project-stakeholder):** Sorts stakeholders on a grid by influence and interest.
-- **[RACI matrix](https://www.atlassian.com/work-management/project-management/raci-chart):** Shows who is Responsible, Accountable, Consulted and Informed.
-- **[Communication plan](https://www.smartsheet.com/content/project-communications-plan):** Describes messages, audiences, channels, timing and who is responsible.
+- **[Stakeholder analysis](https://www.essex.ac.uk/staff/strategic-project-delivery/stakeholder-analysis-comms-plan):** Sorts stakeholders on a grid by influence and interest.
+- **[RACI matrix](https://en.wikipedia.org/wiki/Responsibility_assignment_matrix):** Shows who is Responsible, Accountable, Consulted and Informed.
+- **[Communication plan](https://deliveringresults.leeds.ac.uk/delivering-results-themes/people/communication/):** Describes messages, audiences, channels, timing and who is responsible.
 - **[Champions](https://link.springer.com/article/10.1186/s13012-020-01024-9):** Respected colleagues who support the change in their own teams.

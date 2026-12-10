@@ -25,13 +25,13 @@ prompts:
 - Support the benefits with data, for example [key performance indicators (KPIs)](https://www.kpi.org/kpi-basics/).
 - Link the benefits to the strategic priorities of the organisation.
 - Describe how the benefits will be delivered and measured over time.
-- Adapt the message to each audience, especially management ([stakeholder analysis](https://asana.com/resources/project-stakeholder)).
-- Prepare clear presentations and visuals ([communication plan](https://www.smartsheet.com/content/project-communications-plan)).
+- Adapt the message to each audience, especially management ([stakeholder analysis](https://www.essex.ac.uk/staff/strategic-project-delivery/stakeholder-analysis-comms-plan)).
+- Prepare clear presentations and visuals ([communication plan](https://deliveringresults.leeds.ac.uk/delivering-results-themes/people/communication/)).
 
 ## Methods and tools
 
 - **[Value proposition canvas](https://www.strategyzer.com/library/the-value-proposition-canvas):** Matches what users need with what the solution offers.
 - **[Key performance indicators (KPIs)](https://www.kpi.org/kpi-basics/):** Measures that show progress and results with data.
 - **[Benefits management](https://projectdelivery.gov.uk/teal-book/home/part-e-planning-and-control/chapter-19-benefits-management/):** Identifies and describes benefits and follows them over time.
-- **[Stakeholder analysis](https://asana.com/resources/project-stakeholder):** Shows who needs which message.
-- **[Communication plan](https://www.smartsheet.com/content/project-communications-plan):** Defines messages, audiences, channels and timing.
+- **[Stakeholder analysis](https://www.essex.ac.uk/staff/strategic-project-delivery/stakeholder-analysis-comms-plan):** Shows who needs which message.
+- **[Communication plan](https://deliveringresults.leeds.ac.uk/delivering-results-themes/people/communication/):** Defines messages, audiences, channels and timing.
