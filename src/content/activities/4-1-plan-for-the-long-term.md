@@ -20,7 +20,7 @@ prompts:
 ## Checklist
 
 - Describe what the solution must achieve in the long term for clinical results and patient safety.
-- Create a [roadmap](https://www.projectmanager.com/blog/strategic-roadmap): a long-term plan with milestones, responsible persons and decision points after the pilot.
+- Create a [roadmap](https://www.gov.uk/service-manual/agile-delivery/developing-a-roadmap): a long-term plan with milestones, responsible persons and decision points after the pilot.
 - Plan long-term staffing: who will run, support and update the solution.
 - Check legal and ethical requirements, such as data protection and patient safety rules, and plan how to follow them.
 - Plan the finances: running costs and funding after the pilot.
@@ -30,6 +30,6 @@ prompts:
 
 ## Methods and tools
 
-- **[Roadmap](https://www.projectmanager.com/blog/strategic-roadmap):** Shows the main steps, milestones and responsibilities over several years.
+- **[Roadmap](https://www.gov.uk/service-manual/agile-delivery/developing-a-roadmap):** Shows the main steps, milestones and responsibilities over several years.
 - **[Benefits management](https://projectdelivery.gov.uk/teal-book/home/part-e-planning-and-control/chapter-19-benefits-management/):** Identifies the expected benefits and risks, and follows them until they are achieved.
-- **[Scenario analysis](https://corporatefinanceinstitute.com/resources/financial-modeling/scenario-analysis/):** Describes best-case, likely and worst-case developments to support long-term decisions.
+- **[Scenario analysis](https://www.gov.uk/government/publications/futures-toolkit-for-policy-makers-and-analysts/the-futures-toolkit-html):** Describes best-case, likely and worst-case developments to support long-term decisions.

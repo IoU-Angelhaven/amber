@@ -25,5 +25,5 @@ prompts:
 
 ## Methods and tools
 
-- **[Project charter](https://asana.com/resources/project-charter):** A short document that states the purpose, expected benefits, resources and decision-makers. It is used to ask for approval.
-- **[ADKAR model](https://www.prosci.com/methodology/adkar) and [Kotter’s eight steps](https://www.open.edu/openlearn/money-business/hybrid-working-change-management/content-section-9.3):** Step-by-step models that describe how people and organisations move through a change.
+- **[Project charter](https://learn.nes.nhs.scot/3315):** A short document that states the purpose, expected benefits, resources and decision-makers. It is used to ask for approval.
+- **[ADKAR model](https://www.open.edu/openlearn/money-business/hybrid-working-change-management/content-section-9.4) and [Kotter’s eight steps](https://www.open.edu/openlearn/money-business/hybrid-working-change-management/content-section-9.3):** Step-by-step models that describe how people and organisations move through a change.

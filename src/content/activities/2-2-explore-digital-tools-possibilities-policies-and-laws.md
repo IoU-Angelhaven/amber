@@ -31,4 +31,4 @@ prompts:
 
 - **[EU data protection rules (GDPR)](https://commission.europa.eu/law/law-topic/data-protection/data-protection-explained_en):** The European Commission’s overview of the rules for handling personal data.
 - **[Interviews](https://education.nsw.gov.au/teaching-and-learning/professional-learning/pl-resources/evaluation-resource-hub/collecting-data/interviews-and-focus-groups):** Talk to IT leaders, compliance officers and data protection officers.
-- **[Gap analysis](https://www.learnleansigma.com/guides/gap-analysis/):** Compare what you have today with what you need, and write down the differences.
+- **[Gap analysis](https://online.hbs.edu/blog/post/gap-analysis):** Compare what you have today with what you need, and write down the differences.

@@ -30,7 +30,7 @@ prompts:
 ## Methods and tools
 
 - **[Process map (flowchart)](https://qi.elft.nhs.uk/resource/flow-charts):** A step-by-step drawing of how work flows.
-- **[Swimlane diagram](https://lucid.co/diagram/swimlane/tutorial):** A process map with one row for each person or team, which shows who does what.
+- **[Swimlane diagram](https://performanceandimprovement.nhs.wales/functions/quality-safety-and-improvement/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/swimlane-diagrams-toolkit-guide/):** A process map with one row for each person or team, which shows who does what.
 - **[Service blueprint](https://www.nngroup.com/articles/service-blueprints-definition/):** Shows what the patient sees and what happens behind the scenes, including staff and systems.
 - **[Patient journey map](https://www.nngroup.com/articles/journey-mapping-101/):** Shows the patient’s experience from start to end.
 - **[Value stream mapping](https://performanceandimprovement.nhs.wales/our-work/quality-safety-and-improvement/improvement/improvement-cymru-academy/resource-library/academy-toolkit-guides/value-stream-mapping-toolkit-guide/):** Shows where time is used and where waiting and waste occur in a care process.

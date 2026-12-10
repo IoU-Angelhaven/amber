@@ -20,8 +20,8 @@ prompts:
 ---
 ## Checklist
 
-- Assess readiness for change: culture, earlier experience of change, leadership support and staff engagement ([change readiness assessment](https://www.prosci.com/blog/when-should-you-use-a-change-management-readiness-assessment)).
-- Assess how much the change affects each user group ([change impact assessment](https://thechangecompass.com/how-to-conduct-a-change-impact-assessment-a-complete-practitioner-guide/)).
+- Assess readiness for change: culture, earlier experience of change, leadership support and staff engagement.
+- Assess how much the change affects each user group ([change impact assessment](https://www.dpac.tas.gov.au/divisions/ssmo/change_management/Change_08_-_Factsheet_-_Change_Impact_Assessments.pdf)).
 - Write a clear change story: why the change is needed and what it will bring.
 - Plan tailored communication for each stakeholder group, and listen through forums, town halls and one-to-one conversations.
 - Offer training in several formats, such as classroom, online, hands-on and peer coaching.
@@ -31,8 +31,8 @@ prompts:
 
 ## Methods and tools
 
-- **[ADKAR model](https://www.prosci.com/methodology/adkar):** Five steps for individual change: Awareness, Desire, Knowledge, Ability and Reinforcement.
-- **[Change readiness assessment](https://www.prosci.com/blog/when-should-you-use-a-change-management-readiness-assessment):** Evaluates how prepared the organisation is for change. [ORCA](https://dissemination-implementation.org/assessment-instrument/organizational-readiness-to-change-assessment-orca/) is a validated survey for healthcare settings.
-- **[Change impact assessment](https://thechangecompass.com/how-to-conduct-a-change-impact-assessment-a-complete-practitioner-guide/):** Identifies what will change for each group and how big the impact is.
+- **[ADKAR model](https://www.open.edu/openlearn/money-business/hybrid-working-change-management/content-section-9.4):** Five steps for individual change: Awareness, Desire, Knowledge, Ability and Reinforcement.
+- **[ORCA](https://dissemination-implementation.org/assessment-instrument/organizational-readiness-to-change-assessment-orca/):** A validated survey for healthcare settings that evaluates how prepared the organisation is for change.
+- **[Change impact assessment](https://www.dpac.tas.gov.au/divisions/ssmo/change_management/Change_08_-_Factsheet_-_Change_Impact_Assessments.pdf):** Identifies what will change for each group and how big the impact is.
 - **[Champions and super-users](https://link.springer.com/article/10.1186/s13012-020-01024-9):** Peer leaders who give practical support and encourage use.
-- **[Communication plan](https://www.smartsheet.com/content/project-communications-plan):** Key messages, audiences, channels, timing and responsibilities.
+- **[Communication plan](https://deliveringresults.leeds.ac.uk/delivering-results-themes/people/communication/):** Key messages, audiences, channels, timing and responsibilities.

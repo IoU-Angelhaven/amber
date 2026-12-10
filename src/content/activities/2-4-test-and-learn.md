@@ -30,7 +30,7 @@ prompts:
 
 - **[Usability testing](https://www.nngroup.com/articles/usability-testing-101/):** Watch users do typical tasks with the solution.
 - **[Think-aloud testing](https://www.nngroup.com/articles/thinking-aloud-the-1-usability-tool/):** Users say what they think while they do the tasks.
-- **[Guerrilla testing](https://maze.co/guides/usability-testing/guerrilla/):** Quick, informal tests with people in real settings.
+- **[Guerrilla testing](https://www.gov.uk/service-manual/user-research/doing-pop-up-research):** Quick, informal tests with people in real settings.
 - **[A/B testing](https://www.nngroup.com/articles/ab-testing/):** Compare two versions to see which works better.
 - **[Heuristic evaluation](https://www.nngroup.com/articles/how-to-conduct-a-heuristic-evaluation/):** Experts check the solution against well-known rules for good usability.
 - **[Pilot test](https://www.nccih.nih.gov/grants/pilot-studies-common-uses-and-misuses):** A small test in real or nearly real work.

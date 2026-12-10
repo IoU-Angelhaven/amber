@@ -18,7 +18,7 @@ prompts:
 ## Checklist
 
 - Assess the digital skills of staff (the [European digital competence framework](https://joint-research-centre.ec.europa.eu/projects-and-activities/education-and-training/digital-transformation-education/digital-competence-framework-digcomp/digcomp-30_en) can be used as a reference).
-- Compare the skills needed with the current skills ([skills gap analysis](https://www.aihr.com/blog/skills-gap-analysis/)).
+- Compare the skills needed with the current skills ([skills gap analysis](https://www.hr.admin.cam.ac.uk/files/workforce_planning_toolkit_v1_1_oct_2022.pdf)).
 - Build learning into daily work, for example through short sessions, practice on the job and protected learning time.
 - Offer [coaching and mentoring](https://www.open.edu/openlearn/money-business/workplace-learning-coaching-and-mentoring/content-section-3) by experienced colleagues and super-users.
 - Adjust roles and job plans so that time for learning and new tasks is included.
@@ -28,6 +28,6 @@ prompts:
 ## Methods and tools
 
 - **[Digital competence framework (DigComp)](https://joint-research-centre.ec.europa.eu/projects-and-activities/education-and-training/digital-transformation-education/digital-competence-framework-digcomp/digcomp-30_en):** A European reference for describing and assessing digital skills.
-- **[Skills gap analysis](https://www.aihr.com/blog/skills-gap-analysis/):** Compares the skills needed with the skills available to show training needs.
+- **[Skills gap analysis](https://www.hr.admin.cam.ac.uk/files/workforce_planning_toolkit_v1_1_oct_2022.pdf):** Compares the skills needed with the skills available to show training needs.
 - **[Coaching and mentoring](https://www.open.edu/openlearn/money-business/workplace-learning-coaching-and-mentoring/content-section-3):** Gives staff personal support from a coach or an experienced colleague.
 - **[Champions and super-users](https://link.springer.com/article/10.1186/s13012-020-01024-9):** Colleagues who give practical support and encourage use in their own teams.

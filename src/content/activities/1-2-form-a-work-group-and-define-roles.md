@@ -25,5 +25,4 @@ prompts:
 
 ## Methods and tools
 
-- **[Team charter](https://www.atlassian.com/work-management/project-collaboration/team-charter):** A short agreement about the team’s purpose, roles, ways of working and how decisions are made.
-- **[Kick-off meeting](https://thedigitalprojectmanager.com/project-management/how-to-run-a-great-project-kick-off-meeting/):** A first meeting where the team agrees on goals, roles and next steps.
+- **[Team charter](https://www.ppd.admin.cam.ac.uk/leadership-development/team-charter):** A short agreement about the team’s purpose, roles, ways of working and how decisions are made.
