@@ -1,15 +1,16 @@
 ---
-title: "One person for the paperwork, more time for rehab"
-summary: "When study tasks and clinical work became too much, we gave all study tasks to one person. The others could focus on rehabilitation."
-organisation: "Ängelholms hospital, Region Skåne"
-country: "Sweden"
-topic: "Digital physiotherapy"
+title: One person for the paperwork, more time for rehab
+summary: >-
+  When study tasks and clinical work became too much, we gave all study tasks to
+  one person. The others could focus on rehabilitation.
+organisation: Skåne University hospital, Region Skåne
+country: Sweden
+topic: Digital physiotherapy
 steps:
   - step-3
 icon: owner
 published: true
 ---
-
 ## The starting point
 
 Our physiotherapists delivered digital rehabilitation to patients during cancer treatment. At the same time, they handled the study tasks: consent, questionnaires and functional testing.
