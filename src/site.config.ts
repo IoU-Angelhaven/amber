@@ -16,12 +16,17 @@ export const site = {
   analytics: null as null | { provider: 'goatcounter'; code: string },
 };
 
-export const nav = [
+// Set `hidden: true` to take a page out of the menus. The page itself must also be switched off:
+// the "Learnings & resources" page is hidden for now (the template is `src/pages/_resources.astro`;
+// the leading underscore keeps it out of the website). To show it again, remove the underscore
+// from the file name and set `hidden: false` here.
+const allPages = [
   { href: '/model/', label: 'The implementation model' },
   { href: '/stories/', label: 'Stories' },
-  { href: '/resources/', label: 'Learnings & resources' },
+  { href: '/resources/', label: 'Learnings & resources', hidden: true },
   { href: '/about/', label: 'About AMBeR' },
 ];
+export const nav = allPages.filter((p) => !p.hidden);
 
 // Languages offered in the language menu (machine translation by Google Translate).
 // `code` is the Google Translate language code, `name` is written in the language itself.
