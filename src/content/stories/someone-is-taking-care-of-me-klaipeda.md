@@ -1,15 +1,18 @@
 ---
 title: "\"Someone is taking care of me\""
-summary: "The platform only let patients give feedback with a smiley. We added text messages and updated exercise programmes often, which built trust and motivation."
-organisation: "Klaipėda University"
-country: "Lithuania"
-topic: "Digital physiotherapy"
+summary: >-
+  The platform only let patients give feedback with a smiley. We added text
+  messages and updated exercise programmes often, which built trust and
+  motivation.
+organisation: Klaipėda University
+country: Lithuania
+topic: Digital physiotherapy
+year: "2026"
 steps:
   - step-3
 icon: carechat
 published: true
 ---
-
 ## The starting point
 
 Patients followed exercise programmes on a digital platform. Contact with patients was especially important in the first two weeks.
