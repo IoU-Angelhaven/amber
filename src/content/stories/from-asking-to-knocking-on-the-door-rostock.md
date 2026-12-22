@@ -1,15 +1,18 @@
 ---
-title: "From asking to knocking on the door"
-summary: "General requests to physicians did not lead to referrals. We started approaching them directly, naming specific patients and handing over flyers in person."
-organisation: "University Medicine Rostock"
-country: "Germany"
-topic: "Digital physiotherapy"
+title: From asking to knocking on the door
+summary: >-
+  General requests to physicians did not lead to referrals. We started
+  approaching them directly, naming specific patients and handing over flyers in
+  person.
+organisation: University Medicine Rostock
+country: Germany
+topic: Digital physiotherapy
+year: "2025"
 steps:
   - step-3
 icon: door
 published: true
 ---
-
 ## The starting point
 
 We depended on physicians to refer patients to digital physiotherapy. At first, we asked them to refer patients in general terms.

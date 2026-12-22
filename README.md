@@ -26,12 +26,14 @@ Bra att veta:
 
 ## Sidor
 
+Sidan *Learnings & resources* är dold för tillfället: den syns varken i menyn, sidfoten eller på webben, men koden och texterna finns kvar. För att visa den igen: döp om `src/pages/_resources.astro` till `src/pages/resources.astro` och ta bort `hidden: true` för sidan i `src/site.config.ts`.
+
 | Sida | Adress | Innehåll redigeras i |
 |---|---|---|
 | Home | `/` | Page – Home |
 | The implementation model | `/model/` | Page – The implementation model, Model – Phases, Model – Activities |
 | Stories | `/stories/` | Stories |
-| Learnings & resources | `/resources/` | Page – Learnings & resources |
+| Learnings & resources (dold för tillfället) | `/resources/` | Page – Learnings & resources |
 | Create your local guide | `/local-guide/` | Page – Create your local guide |
 | About AMBeR | `/about/` | Page – About AMBeR |
 | Privacy | `/privacy/` | Page – Privacy |
