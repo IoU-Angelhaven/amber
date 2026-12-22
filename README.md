@@ -38,6 +38,7 @@ Sidan *Learnings & resources* är dold för tillfället: den syns varken i menyn
 | About AMBeR | `/about/` | Page – About AMBeR |
 | Privacy | `/privacy/` | Page – Privacy |
 | Accessibility | `/accessibility/` | Page – Accessibility |
+| Licence and reuse (CC BY 4.0) | `/licence/` | Page – Licence and reuse |
 | AI usage in development | `/ai-usage/` | Page – AI usage in development |
 
 ## Var ligger vad?
