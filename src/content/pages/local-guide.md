@@ -1,21 +1,26 @@
 ---
 title: Create your own local implementation guide
-intro: The implementation model is generic. To make it useful in your
-  organisation, adapt it to your local context, just as every AMBeR partner did.
+intro: >-
+  The implementation model is generic. To make it useful in your organisation,
+  adapt it to your local context, just as every AMBeR partner did.
 downloads:
   - title: The implementation guide as PDF
     format: PDF
-    description: The full guide with all five phases and 30 activities. Best for
-      reading and printing.
-  - title: The implementation guide as Word document
+    description: >-
+      The full guide with all five phases and 30 activities. Best for reading
+      and printing.
+    file: /media/Full AMBeR implementation guide.pdf
+  - title: A template for your own implementation guide
     format: Word
-    description: An editable version of the full guide. Best for adapting it into
-      your own local guide.
+    description: >-
+      An editable version of the guide. Best for adapting it into your own local
+      guide.
+    file: /media/Template customize Implementation guide AMBeR.docx
 contact:
   title: Get in touch
-  text: "We would love to hear from you if you are in this process or already have
-    worked with improving implementation in your organisation. Send an email
-    to:"
+  text: >-
+    We would love to hear from you if you are in this process or already have
+    worked with improving implementation in your organisation. Send an email to:
   email: patrik.goransson@skane.se
 ---
 ## How the AMBeR partners did it
